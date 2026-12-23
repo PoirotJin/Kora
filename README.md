@@ -1,6 +1,6 @@
 # Kora: Program-Conditioned Motion Generation with Selective Contact Editing
 
-**Author:** [Fangcheng Jin (金方程)](https://poirotjin.github.io) · Institute of Automation, Chinese Academy of Sciences (CASIA / UCAS)  
+**Author:** [Fangcheng Jin](https://poirotjin.github.io) · Institute of Automation, Chinese Academy of Sciences (CASIA / UCAS)  
 **Status:** Preprint & Code Releasing Soon (**January 2027**)
 
 ---
