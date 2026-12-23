@@ -17,6 +17,11 @@
   <img src="assets/teaser.png" alt="Kora Multitask Teaser: Staircase Contact Editing, 3D Chair Rollback, Precision Run, and Long-Horizon Dance" width="100%" />
 </p>
 
+## Demo Video
+
+- Watch inline in browser: **[Kora Motion Generation Showcase (poirotjin.github.io)](https://poirotjin.github.io/#kora)**
+- Direct video file in repo: [`assets/kora_demo.mp4`](assets/kora_demo.mp4)
+
 ---
 
 ## Release Roadmap
